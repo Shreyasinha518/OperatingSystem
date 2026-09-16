@@ -6,7 +6,7 @@ echo "3.MULTIPLICATION"
 echo "4.DIVISION"
 echo "5.MODULO"
 echo "6.EXIT......."
-while true
+while [ true ]
 do
 	read -p "Enter your choice: " choice
 	case $choice in
